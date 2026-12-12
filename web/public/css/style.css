@@ -101,7 +101,14 @@ input, select, textarea {
 
 @media (max-width: 640px) {
   .two { grid-template-columns: 1fr; }
-  .table { font-size: 0.85rem; }
+  /* nav: logo + user on the first line, links in a scrollable row below */
+  .nav { gap: 6px 12px; padding-top: 10px; padding-bottom: 8px; }
+  .who { margin-left: auto; gap: 10px; font-size: 0.9rem; }
+  .nav nav { order: 3; flex: 0 0 100%; gap: 18px; flex-wrap: nowrap; overflow-x: auto; white-space: nowrap; padding-bottom: 4px; }
+  /* wide tables scroll sideways instead of squashing */
+  .table { display: block; overflow-x: auto; white-space: nowrap; font-size: 0.85rem; }
+  .table td.actions { display: table-cell; }
+  .card { padding: 16px; }
 }
 
 /* accessibility + SPA */
