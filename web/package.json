@@ -1,0 +1,18 @@
+{
+  "name": "tickettide-web",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Simple web UI for the TicketTide event ticket management system (MSSQL)",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "bcryptjs": "^3.0.3",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-session": "^1.19.0",
+    "msnodesqlv8": "^6.3.1",
+    "mssql": "^12.8.4"
+  }
+}
